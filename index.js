@@ -15,7 +15,7 @@ hpServer.get("/", (req, res) => {
 
 hpServer.use(router);
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 5000;
 
 hpServer.listen(PORT, () => {
     console.log(`Server Started on PORT = ${PORT}`);
